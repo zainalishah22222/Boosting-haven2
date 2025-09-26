@@ -1,0 +1,1 @@
+import React from 'react';export default function ReviewsSection(){return (<section className="bg-white py-16 px-4"><div className="max-w-7xl mx-auto text-gray-800">Reviews Section Placeholder</div></section>)}

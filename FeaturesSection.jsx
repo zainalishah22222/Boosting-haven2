@@ -1,0 +1,1 @@
+import React from 'react';export default function FeaturesSection(){return (<section className="bg-black py-16 px-4"><div className="max-w-7xl mx-auto text-white">Features Section Placeholder</div></section>)}

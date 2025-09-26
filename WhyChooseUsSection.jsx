@@ -1,0 +1,1 @@
+import React from 'react';export default function WhyChooseUsSection(){return (<section className="bg-black py-16 px-4"><div className="max-w-7xl mx-auto text-white">Why Choose Us Placeholder</div></section>)}

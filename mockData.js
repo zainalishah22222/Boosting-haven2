@@ -1,0 +1,1 @@
+export const mockData = {hero:{title:'COINS-BOOSTING-LEVELING MARKET',subtitle:'CHEAPEST, FASTEST, SAFEST AND MOST RELIABLE',ctaText:'SHOP'},reviews:[{id:1,name:'Alex',rating:5,text:'Great service.'}],stats:{ordersCompleted:'25,000+',activeBoosters:'120',supportTeamMembers:'10+',totalRevenue:'$1,000,000'}}; export default mockData;

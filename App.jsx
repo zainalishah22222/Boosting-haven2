@@ -1,0 +1,1 @@
+import React from 'react'; import './App.css'; import { Routes, Route } from 'react-router-dom'; import Header from './components/Header'; import HomePage from './pages/HomePage'; import { Toaster } from './components/ui/toaster'; export default function App(){return (<div className='App'><Header/><Routes><Route path='/' element={<HomePage/>} /></Routes><Toaster/></div>)}\n

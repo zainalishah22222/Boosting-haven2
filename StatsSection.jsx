@@ -1,0 +1,1 @@
+import React from 'react';export default function StatsSection(){return (<section className="bg-gray-100 py-16 px-4"><div className="max-w-7xl mx-auto text-gray-800">Stats Section Placeholder</div></section>)}

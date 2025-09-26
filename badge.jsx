@@ -1,0 +1,1 @@
+import React from 'react'; export const Badge = ({children,className=''})=> <div className={className}>{children}</div>;

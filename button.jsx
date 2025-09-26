@@ -1,0 +1,1 @@
+import React from 'react'; export const Button = ({children,className='',...rest})=> <button className={className} {...rest}>{children}</button>;
